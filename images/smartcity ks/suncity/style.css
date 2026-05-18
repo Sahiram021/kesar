@@ -1,0 +1,700 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	text-decoration: none;
+	list-style: none;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+header{
+	width: 100%;
+	display:flex;
+	justify-content:space-between ;
+	background: white;
+	box-shadow: 0px 2px 10px opx #ccc;
+	align-items: center;
+	padding: 0px 50px;
+}
+header nav ul {
+	display: flex;
+	gap: 20px;
+	align-items: center;
+}
+header nav ul li a {
+	color: darkblue;
+	font-size: 16px;
+	font-weight: bold;
+}
+header nav ul li:nth-child(8) button {
+	color: white;
+	background: green;
+	border:none;
+	padding: 10px 25px;
+	font-weight: bold;
+}
+header nav ul li:last-child button{
+	background: white;
+	color:orange;
+	padding: 10px 25px;
+	font-weight: bold;
+}
+.bannersection{
+	width: 100%;
+}
+.bannersection img{
+	width: 100%;
+}
+form{
+    background: #306598;
+    
+    width: 100%;
+    display: flex;
+    
+    justify-content: center;
+   
+}
+.formmidpart h3{
+	text-align: center;
+	padding-top: 20px;
+	font-size: 20px;
+	font-weight: bold;
+	padding-bottom: 20px;
+}
+.formmid {
+	text-align: center;
+	padding-right: 30px;
+
+}
+.inputtag{
+	width:300px;
+	height: 50px;
+	margin-bottom: 40px;
+
+}
+.inputtype {
+	padding: 20px 0px;
+	font-size: 30px;
+
+}
+.formmid button{
+	background: green;
+	color: white;
+	width:300px;
+	height: 50px;
+}
+.city{
+	background:#f3f3f3; 
+	
+
+}
+.smartcity h2{
+	color:#306598; 
+	text-align: center;
+	padding-top: 20px;
+}
+.smartcity h4{
+	text-align: center;
+	margin-top: 20px;
+}
+
+.citysmartwhy{
+	display: flex;
+	width: 100%;
+
+	justify-content: center;
+}
+
+
+
+.city figure img{
+	display: flex;
+	justify-content: space-between;
+	padding-top: 30px;
+}
+.Projectoverview {
+	width: 1320px;
+	display: flex;
+	justify-content: space-between;
+}
+
+.Projectoverviewleft  img{
+	width: 650px;
+	margin-left: 40px;
+	margin-right: 30px;
+	margin-top: 50px;
+}
+.Projectoverviewright button{
+	color: white ;
+	background: green;
+	width: 200px;
+	height: 30px;
+	font-weight: bold;
+	font-size: 20px;
+	margin-left:0px
+}
+.Projectoverviewright h1{
+	color:darkblue;
+	font-weight: normal;
+	font-family: sans-serif;
+	margin-top: 70px;
+	margin-bottom: 20px;
+}
+.Projectoverviewright {
+	width: 50%;
+}
+.Projectoverviewright  p{
+	margin-bottom: 20px;
+	line-height:24px;
+	text-align: justify;
+}
+.justaplot{
+	background: #f8f8f8;
+	margin-top: 30px;
+}
+.plot h2{
+	color: darkblue;
+	text-align: center;
+	margin-bottom: 20px;
+	padding-top: 50px;
+}
+.plot{
+	text-align: center;
+	line-height: 24px;
+	word-spacing: 1px;
+
+}
+.plotss{
+	display: flex;
+	justify-content: space-around;
+	background: #f8f8f8;
+
+}
+
+.plotleftrow{
+	display: flex;
+	gap: 20px;
+}
+.plotleft b{
+	font-size: 16px;
+	font-weight: bold;
+}
+.plotrightrow{
+	display: flex;
+	gap: 20px;
+}
+.projectapproved {
+	background: white;
+	padding: 20px;
+	
+
+}
+
+.projectapproved > div {
+	display: flex;
+	justify-content: center;
+}
+.projectapproved p{
+	font-size: 14px;
+	font-weight: bold;
+	text-align: center ;
+	margin-top: 20px;	
+}
+.bordertop{
+	border-top: 1px solid black;
+	margin: auto;
+	width: 1170px;
+
+}
+.midborder{
+	margin-top: 20px;
+}
+.midborder p{
+	margin-bottom: 20px;
+	text-align: justify;
+	font-size: 14px;
+}
+.Registry{
+	width: 1170px;
+	display: flex;
+	justify-content: space-between;
+	margin: auto;
+	text-align: center;
+
+}
+.Registryplots{
+	width: 20%;
+	border: 1px solid black;
+	box-shadow: 0px 2px 10px 0px #ccc;
+	margin-top: 0px;
+}
+.Registryplots img{
+	padding: 10px 40px;
+}
+.Registryplots h1{
+	margin-bottom: 10px;
+}
+.Registryplots h3{
+	font-size: 16px;
+}
+.price{
+	width: 1170px;
+	margin: auto;
+
+}
+.pricelist h1{
+	color: #306598 ;
+	text-align: center;
+	margin-top: 20px;
+	margin-bottom:20px;
+
+}
+.pricelist h3{
+	font-size: 20px;
+	color: #306598;
+	text-align: center;
+	margin-top: 20px;
+}
+.borderbottom{
+	border-bottom: 1px solid black;
+}
+.sunrisephoto{
+	width: 1170px;
+	margin: auto;
+	padding-top: 50px;
+	padding-left: 80px;
+}
+.highlightsofcity h1{
+	color:#306598;
+	font-weight: bold;
+	padding-top: 30px;
+	text-align: center;
+	margin-bottom: 20px;
+}
+.borders{
+	border: 1px solid #ccc;
+	margin-bottom: 20px;
+}
+.highlights{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 1170px;
+	margin: auto;
+}
+.highlightleft{
+	padding-bottom: 20px;
+}
+.highlightleft p{
+	text-align: center;
+	font-size: 14px;
+}
+.highlighmid{
+	padding-bottom: 20px;
+}
+
+.highlightmid p{
+	text-align: center;
+	font-size: 14px;
+}
+.highlightright{
+	padding-bottom: 20px;
+}
+
+.highlightright p{
+	text-align: center;
+	font-size: 14px;
+}
+.highlightsimage img{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.booknow {
+	padding-top: 60px;
+	margin: auto;
+	text-align: center;
+	width: 1170px;
+	padding-bottom: 50px;
+	
+}
+.booknow button{
+	color: black;
+	background: #ce9600;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 20px 50px;
+	border-radius: 0%
+}
+
+.videosection h1{
+	text-align: center;
+	padding-top: 30px;
+	color: darkblue;
+}
+.videosection p{
+	text-align: center;
+	padding-top: 20px;
+}
+.sharevideo {
+	display: flex;
+	gap: 20px;
+	width: 1170px;
+	margin: auto;
+	margin-top: 50px;	
+}
+.sharevideo figure{
+	flex-grow: 1;
+}
+.sharevideo figure iframe{
+	width: 100%;
+	height: 350px;
+}
+.tablesection{
+	width:100%;
+	padding-top: 30px;
+}
+.midtable{
+	width: 1170px;
+	margin: auto;
+}
+.midtable table{
+	width: 100%;
+	border-collapse: collapse;
+}
+.midtable table thead tr th{
+	background: #306598;
+	padding: 20px 0px;
+	color: white;
+
+}
+.midtable tbody{
+	justify-content: center;
+	width: 100%;
+}
+.midtable table tbody tr td{
+	background: whitesmoke;
+	padding: 20px 0px ;
+	text-align: center;
+}
+.midtable table tbody tr td button{
+	background: black;
+	border-radius: 8px;
+	color: white;
+	padding: 10px 0px ;
+}
+.site{
+	width: 100%;
+	padding-top: 50px;
+}
+.siteplan {
+	width: 1170px;
+	margin: auto;
+	text-align: center;
+}
+.siteplan h1{
+	font-size: 35px;
+	font-weight: bold;
+	color: #306598;
+	padding-top: 20px;
+	text-align: center;
+	letter-spacing: 2px;
+}
+.siteplan p{
+	font-size: 16px;
+	text-align: center;
+	padding-top: 20px;
+	padding-bottom: 30px;
+}
+.siteplan figure{
+	width: 100%;
+	text-align: center;
+}
+.siteplan img{
+	width: 750px;
+	
+}
+.siteplan button{
+	border-radius: 8px;
+	padding: 20px 48px;
+	background: #ce9600;
+	color: black;
+	font-weight: bold;
+	font-size: 20px;
+	border-collapse: collapse;
+	margin: 50px 0px;
+}
+.map{
+	width: 100%;
+}
+.location{
+	width: 1170px;
+	margin: auto;
+	text-align: center;
+}
+.location h1{
+	font-size: 30px;
+	text-align: center;
+	font-weight: bold;
+	text-transform: uppercase;
+	color:#306598 ;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	letter-spacing: 2px;
+}
+.location p{
+	font-size: 20px;
+	text-align: center;
+	color: black;
+	padding-bottom: 50px;
+}
+.location figure{
+	width: 100%;
+	padding-bottom: 50px;
+}
+.location img{
+	width: 750px;
+}
+.googlemap{
+	padding-bottom: 50px;
+}
+.landmark{
+	width: 100%;
+}
+.importantlandmark{
+	width: 100%;
+	margin: auto;
+}
+.importantlandmark h1{
+	font-size: 30px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: center;
+	padding: 30px 0px;
+
+}
+.key{
+	width: 1170px;
+	margin: auto;
+}
+.key p{
+	font-size: 25px;
+	color: black;
+	padding:20px 0px;
+}
+.keyitems ul{
+	padding-top: 10px;
+}
+.keyitems ul li{
+	padding-top: 5px;
+}
+.Amenities{
+	width: 100%;
+	padding-top: 50px;
+}
+.greenary{
+	width: 1170px;
+	margin: auto;
+	
+}
+.greenary h1{
+	font-size: 30px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: center;
+	padding: 30px 0px;
+}
+.greenary p{
+	font-size: 20px;
+	text-align: center;
+	color: black;
+	padding-bottom: 30px;
+}
+.greenary figure{
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(5, 1fr);
+	gap: 10px;
+	align-items: center;
+	padding-top: 20px;
+	padding-bottom: 30px;
+	margin-left: 50px;
+}
+.faq{
+	width: 100%;
+}
+.faqques{
+	width: 1170px;
+	margin: auto;
+}
+.faqques h1{
+	font-size: 35px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: center;
+	padding: 30px 0px;
+}
+.faqques p{
+	font-size: 20px;
+	text-align: center;
+	color: black;
+	padding-bottom: 30px;
+}
+.ques h4{
+	font-size: 20px;
+	color:black;
+	padding: 10px 0px;
+	text-transform: uppercase;
+}
+.quesitem ul li{
+	font-size: 16px;
+	color: black;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+.projectgallery{
+	width: 100%;
+	padding-top: 50px;
+}
+.gallery{
+	width: 1170px;
+	margin: auto;
+}
+.gallery h1{
+	font-size: 35px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: center;
+	padding: 50px 0px;
+	text-transform: uppercase;
+}
+.gallery figure{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin: auto;
+}
+.gallery figure img{
+	width: 22%;
+	height: 250px;
+}
+.Home{
+	width: 100%;
+}
+.homeloan{
+	width: 1170px;
+	margin: auto;
+}
+.homeloan h1{
+	font-size: 30px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: center;
+	text-transform: uppercase;
+	padding-top: 50px;
+}
+.homeloan p{
+	font-size: 20px;
+	text-align: center;
+	color: black;
+	padding-top: 20px;
+	padding-bottom: 30px;
+}
+.homeloan figure{
+	width: 100%;
+	display: grid;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 20px;
+	padding-bottom: 60px;
+
+}
+.homeloan img{
+	width: 100%;
+	box-shadow: 0px 0px 10px 2px #ccc;
+	padding: 20px;
+}
+.schedule{
+	width: 100%;
+}
+.sitevisit{
+	width: 1170px;
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	align-items: center;
+	border: 5px solid #306598;
+	padding: 20px;
+}
+.sitevisit figure{
+	width: 100%;
+}
+
+.sitevisit img{
+	width: 500px;
+}
+
+.sitevisit article h1{
+	font-size: 30px;
+	color:#306598;
+	font-weight: bold;
+	letter-spacing: 1px;
+	text-align: justify;
+	text-transform: uppercase;
+	padding-top: 50px;
+	padding-bottom: 30px;
+}
+.sitevisit article p{
+	font-size: 15px;
+	text-align: justify;
+	color: black;
+	padding-bottom: 20px;
+	letter-spacing: 1px;
+}
+.sitevisit article button{
+	padding: 15px 30px;
+	color: white;
+	background: linear-gradient(to right, #4a9c46, #3db138, #40d954, #5cc044, #4b9f45);
+	border-collapse: collapse;
+	font-size: 20px;
+}
+.sitevisit article button i{
+	margin-right: 10px;
+}
+.footer{
+	width: 100%;
+	padding-top: 50px;
+	background: #306598;
+}
+.footermid{
+	width: 1170px;
+	margin: auto;
+	display: flex;
+	align-items: center;
+}
+.footermid h2{
+	width: 50%;
+	color: white;
+	text-align: right;
+	text-transform: uppercase;
+}
+.footermid p{
+	text-align: center;
+}
+.footeritem p a {
+	color: white;
+}
+.footeritem{
+	width: 50%;
+	text-align: center;
+	margin: auto;
+	padding: 20px;
+}
+.footeritem p{
+	color: white;
+	padding: 5px;
+}

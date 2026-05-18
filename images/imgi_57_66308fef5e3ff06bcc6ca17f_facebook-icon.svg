@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 55.1 (78136) - https://sketchapp.com -->
+    <title>facebook-icon</title>
+    <desc>Created with Sketch.</desc>
+    <g id="facebook-icon" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#F7F7F7" x="0" y="0" width="24" height="24"></rect>
+        <g id="facebook_icon-copy" transform="translate(7.000000, 3.000000)" fill="#333333" fill-rule="nonzero">
+            <path d="M9.8999997,3.13739992 L8.1056322,3.13858117 C6.6984954,3.13858117 6.4256467,3.8012624 6.4256467,4.77343112 L6.4256467,6.91858107 L9.7820433,6.91858107 L9.3447705,10.2792372 L6.4256467,10.2792372 L6.4256467,18.8999995 L2.92627264,18.8999995 L2.92627264,10.2792372 L0,10.2792372 L0,6.91858107 L2.92627264,6.91858107 L2.92627264,4.44149988 C2.92627264,1.56515621 4.698002,0 7.2847031,0 C8.5238414,0 9.5890237,0.09095625 9.8999997,0.1323 L9.8999997,3.13739992 Z" id="Path"></path>
+        </g>
+    </g>
+</svg>

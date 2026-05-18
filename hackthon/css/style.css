@@ -1,0 +1,210 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background-color: #F4EDDF;
+}
+.head {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 40px;
+  
+}
+
+.head1 {
+    flex-basis: 15%;
+}
+
+.head1 img {
+    width: 100%;
+}
+
+.heada1 ul {
+    display: flex;
+    gap: 50px;
+    padding: 20px 0px;
+}
+
+.heada1 ul li a {
+    font-weight: bolder;
+    color: black;
+    font-size: 18px;
+
+}
+
+.head2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.heada2 button {
+    padding: 12px 22px;
+    background-color: #FE8532;
+    border: none;
+    border-radius: 25px;
+}
+
+.heada2 button a {
+    color: black;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.locationtop {
+    width: 100%;
+}
+
+.locationtext {
+    max-width: 1320px;
+    margin: auto;
+}
+
+.locationtext>h2 {
+    font-size: 30px;
+    padding: 15px 0px;
+}
+
+.locationtext>p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.location {
+    max-width: 1320px;
+    margin: auto;
+    height: 700px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 20px;
+}
+
+
+.locactionleft {
+    padding: 10px;
+}
+
+.locLefttop {
+    background-color: white;
+    border-radius: 20px;
+    height: 150px;
+    padding: 20px;
+}
+
+.locLefttop>form {
+    padding: 15px 0px;
+}
+
+.locLefttop>form>input {
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    text-transform: capitalize;
+    border: none;
+    border-bottom: 1px solid black;
+    width: 100%;
+    padding-bottom: 5px;
+}
+
+.locLefttop>h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: rgba(0, 0, 0, 0.636);
+    padding-bottom: 10px;
+}
+
+.locactionright {
+    width: 100%;
+    padding: 10px;
+}
+
+.locactionleft>h4 {
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.locScrol{
+    height: 40vh;
+    overflow-y: scroll;
+}
+
+.locAddress {
+    background-color: white;
+    border-radius: 20px;
+    height: 280px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.locAddress>h1 {
+    padding: 10px;
+    text-align: left;
+}
+.locAddress>h1:hover {
+  color: #FF8633;
+}
+
+.locAddress>p {
+    padding: 10px;
+    text-align: left;
+    font-size: 25px;
+    font-weight: 500;
+}
+.locAddress>p:hover {
+ color: #FF8633;
+}
+.locAddress>p:nth-child(3) {
+    font-size: 20px;
+    padding: 20px 10px;
+}
+
+.locAddress>button {
+    background-color: #FF8633;
+    width: 80%;
+    border-radius: 20px;
+    padding: 10px 0px;
+    border: none;
+    font-size: 20px;
+    text-transform: capitalize;
+
+}
+.floor1{
+    
+    width: 100%;
+    padding: 10px;
+    background-color:black;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+.floor2 i{
+color:white;
+margin-top: 20px;
+margin-left: 15px;
+font-size: 20px;
+
+}
+.floor2 ul{
+     padding-top: 20px;
+}
+.floor2 ul li{
+    padding-bottom: 20px;
+}
+.floor2 ul li a{
+     color: white;
+     font-weight: bolder;
+     
+}
+.floor3 img{
+    width:100px;
+}

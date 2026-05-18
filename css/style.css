@@ -1,0 +1,967 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+}
+
+body {
+    background-color: #F4EDDF;
+    position: relative;
+}
+
+header {
+    position: sticky;
+    top: 0px;
+    background-color: #F4EDDF;
+    z-index: 100;
+}
+
+@keyframes any {
+    0% {
+        transform: scale(1);
+
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.head {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 40px;
+
+}
+
+.head1 {
+    flex-basis: 15%;
+}
+
+.head1 img {
+    width: 100%;
+}
+
+.heada1 ul {
+    display: flex;
+    gap: 50px;
+    padding: 20px 0px;
+}
+
+.heada1 ul li a {
+    font-weight: bolder;
+    color: black;
+    font-size: 18px;
+
+}
+
+.head2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.heada2 button {
+    padding: 12px 22px;
+    background-color: #FE8532;
+    border: none;
+    border-radius: 25px;
+}
+
+.heada2 button:hover {
+    background-color: lightgreen;
+}
+
+.heada2 button a {
+    color: black;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.top {
+    width: 100%;
+
+}
+
+.top1 {
+    max-width: 1320px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+
+    background: url(../images/imgi_44_68e41285fb10a5a66750c110_home-banner\ \(1\)\ \(1\).avif);
+    background-size: cover;
+    height: 100vh;
+    border-radius: 25px;
+    box-shadow: inset -5px 50px 50px black;
+
+
+
+}
+
+.tops1 {
+    align-items: center;
+    justify-content: left;
+}
+
+.tops1 h1 {
+    flex-basis: 40%;
+
+    color: white;
+    font-size: 65px;
+    padding-left: 30px;
+    padding-top: 200px;
+
+}
+
+.tops2a1 {
+    flex-basis: 60%;
+    background-color: white;
+    border-radius: 25px;
+    margin-top: 100px;
+    margin-right: 50px;
+    padding: 20px;
+}
+
+.tops2a1 input {
+    margin-top: 5px;
+    padding: 10px 58px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+.tops2a1 p {
+    padding: 10px;
+
+}
+
+.tops2a1 p a {
+    color: black;
+
+}
+
+.tops2a1 p a i {
+    padding-left: 20px;
+}
+
+.tops2a2 {
+    padding: 50px;
+    background-color: white;
+    margin-right: 50px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.tops2a2 h4 {
+    line-height: 22px;
+
+}
+
+.tops2a2 p {
+    padding-top: 50px;
+}
+
+.main {
+    width: 100%;
+    padding-top: 35px;
+}
+
+.main1 {
+    max-width: 1320px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+.mains1 {
+    flex-basis: 40%;
+    background-color: #FF8633;
+    padding-top: 25px;
+    padding-left: 20px;
+    padding-right: 100px;
+    border-radius: 25px;
+}
+
+.mains1 h2 {
+    padding-bottom: 25px;
+}
+
+.mains1 p {
+    color: black;
+    line-height: 24px;
+    word-spacing: 1px;
+    padding-bottom: 40px;
+    font-size: 18px;
+}
+
+.mains2 {
+    flex-basis: 60%;
+    border-radius: 25px;
+    margin-left: 15px;
+    overflow: hidden;
+}
+
+.mains2 img {
+    width: 100%;
+    border-radius: 25px;
+
+}
+
+.mains2 img:hover {
+    animation: any 5s infinite;
+    animation-timing-function: linear;
+}
+
+.more {
+    width: 100%;
+    padding-top: 35px;
+
+}
+
+.more1 {
+    max-width: 1320px;
+    margin: auto;
+    display: flex;
+
+}
+
+.mores1 {
+    flex-basis: 60%;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.mores1 img {
+    width: 100%;
+    border-radius: 25px;
+
+}
+
+.mores1 img:hover {
+    animation: any 5s infinite;
+    animation-timing-function: linear;
+}
+
+.mores2 {
+    flex-basis: 40%;
+    margin-left: 15px;
+    background-color: #FF8633;
+    padding-top: 25px;
+    padding-left: 20px;
+    padding-right: 100px;
+    border-radius: 25px;
+}
+
+.mores2 h2 {
+    padding-bottom: 20px;
+}
+
+.mores2 p {
+    color: black;
+
+    line-height: 24px;
+    word-spacing: 1px;
+    padding-bottom: 40px;
+    font-size: 18px;
+}
+
+.the {
+    width: 100%;
+    padding-top: 30px;
+
+}
+
+.the1 {
+    max-width: 1320px;
+    margin: auto;
+}
+
+.the1 h2 {
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+
+.the2 {
+    max-width: 1320px;
+    margin: auto;
+    display: grid;
+
+    gap: 15px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.thes1 {
+    padding-top: 80px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 25px;
+    border-radius: 25px;
+    background-color: black;
+    color: white;
+}
+
+.thes1 p {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 22px;
+    line-height: 23px;
+}
+
+.today {
+    width: 100%;
+    padding-top: 30px;
+}
+
+.today1 {
+    max-width: 1320px;
+    margin: auto;
+    background-image: url(https://cdn.prod.website-files.com/6629184900a2ef9802de6081/686eb4b7961e873d58723ac8_start-fitness-journey.webp);
+    height: 500px;
+    background-size: cover;
+}
+
+.todays1 h2 {
+    color: white;
+    font-size: 50px;
+    padding-top: 100px;
+    padding-left: 80px;
+}
+
+.todays1 button {
+    padding: 10px 25px;
+    margin-top: 20px;
+    margin-left: 100px;
+    background-color: #FE8532;
+    font-weight: bolder;
+    font-size: 20px;
+    border: none;
+    box-shadow: 0px 10px 5px black;
+    border-radius: 25px;
+
+}
+
+.todays1 button:hover {
+    background-color: lightgreen;
+}
+
+.floor {
+    width: 100%;
+    padding-top: 30px;
+}
+
+.floor1 {
+
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.floor2 i {
+    color: white;
+    margin-top: 20px;
+    margin-left: 15px;
+    font-size: 20px;
+
+}
+
+.floor2 ul {
+    padding-top: 20px;
+}
+
+.floor2 ul li {
+    padding-bottom: 20px;
+}
+
+.floor2 ul li a {
+    color: white;
+    font-weight: bolder;
+
+}
+
+.floor3 img {
+    width: 100px;
+}
+
+.head {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding: 20px 40px;
+  
+}
+
+.head1 {
+    flex-basis: 15%;
+}
+
+.head1 img {
+    width: 100%;
+}
+
+.heada1 ul {
+    display: flex;
+    gap: 50px;
+    padding: 20px 0px;
+}
+
+.heada1 ul li a {
+    font-weight: bolder;
+    color: black;
+    font-size: 18px;
+
+}
+
+.head2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.heada2 button {
+    padding: 12px 22px;
+    background-color: #FE8532;
+    border: none;
+    border-radius: 25px;
+}
+
+.heada2 button a {
+    color: black;
+    font-size: 18px;
+    font-weight: bolder;
+}
+
+.locationtop {
+    width: 100%;
+}
+
+.locationtext {
+    max-width: 1320px;
+    margin: auto;
+}
+
+.locationtext>h2 {
+    font-size: 30px;
+    padding: 15px 0px;
+}
+
+.locationtext>p {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.location {
+    max-width: 1320px;
+    margin: auto;
+    height: 700px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 20px;
+}
+
+
+.locactionleft {
+    padding: 10px;
+}
+
+.locLefttop {
+    background-color: white;
+    border-radius: 20px;
+    height: 150px;
+    padding: 20px;
+}
+
+.locLefttop>form {
+    padding: 15px 0px;
+}
+
+.locLefttop>form>input {
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+    text-transform: capitalize;
+    border: none;
+    border-bottom: 1px solid black;
+    width: 100%;
+    padding-bottom: 5px;
+}
+
+.locLefttop>h3 {
+    font-size: 20px;
+    text-transform: capitalize;
+    color: rgba(0, 0, 0, 0.636);
+    padding-bottom: 10px;
+}
+
+.locactionright {
+    width: 100%;
+    padding: 10px;
+}
+
+.locactionleft>h4 {
+    font-size: 20px;
+    padding: 10px;
+}
+
+
+.locScrol{
+    height: 40vh;
+    overflow-y: scroll;
+}
+
+.locAddress {
+    background-color: white;
+    border-radius: 20px;
+    height: 280px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.locAddress>h1 {
+    padding: 10px;
+    text-align: left;
+}
+.locAddress>h1:hover {
+  color: #FF8633;
+}
+
+.locAddress>p {
+    padding: 10px;
+    text-align: left;
+    font-size: 25px;
+    font-weight: 500;
+}
+.locAddress>p:hover {
+ color: #FF8633;
+}
+.locAddress>p:nth-child(3) {
+    font-size: 20px;
+    padding: 20px 10px;
+}
+
+.locAddress>button {
+    background-color: #FF8633;
+    width: 80%;
+    border-radius: 20px;
+    padding: 10px 0px;
+    border: none;
+    font-size: 20px;
+    text-transform: capitalize;
+
+}
+.floor1{
+    
+    width: 100%;
+    padding: 10px;
+    background-color:black;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+.floor2 i{
+color:white;
+margin-top: 20px;
+margin-left: 15px;
+font-size: 20px;
+
+}
+.floor2 ul{
+     padding-top: 20px;
+}
+.floor2 ul li{
+    padding-bottom: 20px;
+}
+.floor2 ul li a{
+     color: white;
+     font-weight: bolder;
+     
+}
+.floor3 img{
+    width:100px;
+}
+
+.bannersection{
+width: 100%;
+
+}
+.midbanner{
+	max-width: 1320px;
+	margin: auto;
+}
+
+.bannersection figure img{
+	width: 100%;
+	
+	
+}
+.membershipsection{
+	width: 100%;
+	margin: auto;
+}
+.midmembershipsection{
+	max-width: 1320px;
+}
+.midmembershipsection h1{
+	padding-top: 15px;
+}
+
+.prsection{
+	width: 200px;
+	height: 200px;
+	background: #FF6F0D;
+	margin: auto;
+	border-radius: 20px;
+}
+.prsection h3{
+	padding: 30px 0px;
+	font-size: 32px;
+	text-align: center;
+}
+.benefitsection{
+	width: 100%;
+}
+.benefitsection h2{
+	text-align: center;
+	padding: 20px 0px;
+	font-size: 30px;
+
+}
+.benmid{
+	max-width: 1320px;
+	display: grid;
+	margin: auto;
+	grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+}
+.benmid1{
+	display: flex;
+	align-items: center;
+	width: 200px;
+	margin: auto;
+	padding: 20px;
+	justify-content: center;
+}
+.benmid1 h3{
+	font-size: 15px;
+}
+.benmid1>p{
+	font-size: 10px;
+}
+.gallerysection{
+ max-width: 1320px;
+ display: flex;
+ gap: 5px;
+ padding: 30px;
+
+}
+.galleryleft{
+	
+	background:#FF8633;
+	flex-basis: 40%;
+	border-radius: 20px;
+
+}
+.galleryright{
+	
+	flex-basis: 60%;
+
+}
+.galleryright img{
+	width: 100%;
+	border-radius: 20px;
+}
+
+.galleryimage{
+	width: 400px;
+	display: flex;
+	gap: 20px;
+	margin: auto;
+}
+
+
+.galleryleft h3{
+	padding: 20px;
+}
+.galleryleft ul{
+
+	font-size: 20px;
+	align-items: center;
+}
+
+.headline{
+ 	width: 100%;
+    
+ 	background-color: #f4eddf;	
+}
+.midheadline{
+    width: 1320px;
+    margin: auto;
+}
+.midheadline img{
+    width: 100%;
+    border-radius: 20px;
+    margin: 20px 0px;
+
+}
+.secondline{
+    width: 100%;
+    background-color: #eeeeee;
+}
+.midsecondline{
+    width: 1320px;
+    margin: auto;
+
+}
+.midsecondline h2{
+    font-size: 50px;
+    padding: 70px 0px;
+    text-align: center;
+}
+.midsecondline p{
+    padding-bottom: 70px;
+    text-align: center;
+    font-size: 18px;
+}
+.thirdline{
+    width: 100%;
+ 	background-color: #f4eddf;	
+}
+.midthirdline{
+    display: flex;
+        width: 1320px;
+        align-items: center;
+    margin: auto;
+    gap: 20px;
+}
+.leftpart3{
+    margin: 20px 0px;
+    flex-basis: 35%;
+    background-color: #ff8633;
+    padding: 35px;
+    border-radius: 30px;
+
+}
+.leftpart3 h1{
+
+font-size:55px;
+
+margin-bottom:10px;
+
+}
+
+.leftpart3 h3{
+
+font-size:24px;
+
+margin-bottom:20px;
+
+}
+
+.leftpart3 p{
+
+font-size:20px;
+
+line-height:1.6;
+
+margin-bottom:20px;
+}
+
+.leftpart3 h4{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.leftpart3 ul{
+font-size:20px;
+line-height:1.8;
+padding-left:25px;
+}
+.rightpart3{
+    flex-basis: 65%;
+
+}
+.rightpart3 img{
+    width: 100%;
+    border-radius: 30px;
+    height: auto;
+}
+.class-section{
+text-align:center;
+padding:60px 80px;
+background-color: #c7b99e;
+}
+.class-section h1{
+font-size:40px;
+margin-bottom:50px;
+}
+.cards{
+    width: 1320px;
+    margin: auto;
+display:flex;
+justify-content:center;
+gap:40px;
+}
+.card{
+background: #f4eddf;
+width:410px;
+padding:40px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+text-align:left;
+}
+.card h2{
+font-size:40px;
+margin-bottom:20px;
+}
+.card ul{
+padding-left:20px;
+line-height: 2;
+font-size:18px;
+}
+.container{
+    width: 100%;
+    background-color: #eeeeee;
+}
+.containermid{
+max-width:1320px;
+margin:auto;
+text-align:left;
+}
+.containermid h2{
+    font-size: 30px;
+    padding-top: 30px;
+}
+.containermid p{
+    font-size: 18px;
+}
+.containermid h3{
+    font-size: 22px;
+}
+.desc{
+color:#555;
+margin-bottom:30px;
+}
+
+.zones{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:20px;
+
+}
+
+.zone{
+width:280px;
+height:180px;
+border-radius:12px;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+margin-bottom: 40px;
+}
+
+.zone h4{
+margin:10px;
+font-size:25px;
+}
+
+.zone p{
+font-size:30px;
+}
+
+/* Colors */
+
+.zone1{
+    
+background:linear-gradient(to right,#8e8e8e,#b5b5b5);
+}
+
+.zone2{
+background:linear-gradient(to right,#1a5fff,#4da6ff);
+}
+
+.zone3{
+background:linear-gradient(to right,#16a34a,#4ade80);
+}
+
+.zone4{
+background:linear-gradient(to right,#f97316,#fb923c);
+}
+
+.zone5{
+background:linear-gradient(to right,#dc2626,#ef4444);
+}
+
+.note{
+margin-top:20px;
+font-size:14px;
+color:#666;
+}
+.leftpart4{
+    margin: 20px 0px;
+    flex-basis: 35%;
+    background-color: #ff8633;
+    padding: 115px 35px;
+    border-radius: 30px;
+
+}
+.leftpart4 h3{
+
+font-size:30px;
+
+margin-bottom:10px;
+
+}
+.leftpart4 p{
+    font-size: 22px;
+    
+}
+
+.today1{
+    max-width: 1320px;
+    margin: auto;
+    background-image: url(https://cdn.prod.website-files.com/6629184900a2ef9802de6081/686eb4b7961e873d58723ac8_start-fitness-journey.webp);
+    height:500px;
+    background-size: cover;  
+    border-radius: 30px;
+}
+.todays1 h2{
+    color: white;
+    font-size: 50px;
+    padding-top: 100px;
+    padding-left: 80px;
+    
+}
+.todays1 button{
+    padding: 10px 25px;
+    margin-top: 20px;
+    margin-left: 100px;
+    background-color: #FE8532;
+    font-weight: bolder;
+    font-size: 20px;
+    border: none;
+    box-shadow: 0px 10px 5px black;
+    border-radius: 25px;
+
+}
